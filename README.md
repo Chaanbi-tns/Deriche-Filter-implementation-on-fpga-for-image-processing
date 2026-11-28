@@ -107,7 +107,7 @@ The equation maps to a subtractor, a multiplication by γ, an adder and a regist
 
 1. Clone the repository.
 2. Open `vivado/vivado.xpr` with Vivado 2025.2.
-3. In `design_1`, run *Generate Output Products*, then *Create HDL Wrapper* if needed.
+3. In `design_1`, run *Generate Output Products*, then *Create HDL Wrapper* if needed,you might have to add IP block from folder "dvi2rgb_v1_7" and "rgb2vga_v1_0" then you you update block design in the project,before generating bitstream and program the device.
 4. Run synthesis, implementation and bitstream generation.
 
 

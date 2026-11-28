@@ -13,7 +13,7 @@ Electrical Engineering studies, ENIT (National Engineering School of Tunis).
 It is implemented with multiplexers, hardwired shifts and adders, without a hardware multiplier.
 No pipeline register is inserted inside the recursive loop, which preserves the filter equation.
 
-![Smoother architecture](Architecture de lisseur.png)
+![Smoother architecture](Architecture%20de%20lisseur.png)
 
 ## Pipeline
 
@@ -24,9 +24,18 @@ No pipeline register is inserted inside the recursive loop, which preserves the 
 | Bidirectional filtering | `filtre1d`, `LIFO` |
 | Window, zoom and display | `window`, `zoom`, `y2rgb`, `rgb2vga` |
 
-![Block design](Block_Design.png)
-![Block design](Block_Design1.png)
-![Block design](Block_Design2.png)
+## Block design
+
+<table>
+  <tr>
+    <td width="33%"><a href="Block_Design.png"><img src="Block_Design.png" alt="Block design, view 1" width="100%"></a></td>
+    <td width="33%"><a href="Block_Design1.png"><img src="Block_Design1.png" alt="Block design, view 2" width="100%"></a></td>
+    <td width="33%"><a href="Block_Design2.png"><img src="Block_Design2.png" alt="Block design, view 3" width="100%"></a></td>
+  </tr>
+</table>
+
+<p align="center"><em>Click an image to enlarge it.</em></p>
+
 ## Repository layout
 
 | Folder | Content |
@@ -34,7 +43,6 @@ No pipeline register is inserted inside the recursive loop, which preserves the 
 | `vhdl/` | VHDL sources |
 | `vivado/` | Vivado project |
 | `dvi2rgb_v1_7/`, `rgb2vga_v1_0/` | IP cores used by the block design |
-| `docs/` | Figures |
 
 ## Getting started
 

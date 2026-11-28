@@ -13,7 +13,7 @@ Electrical Engineering studies, ENIT (National Engineering School of Tunis).
 It is implemented with multiplexers, hardwired shifts and adders, without a hardware multiplier.
 No pipeline register is inserted inside the recursive loop, which preserves the filter equation.
 
-![Smoother architecture](Architecture_de_lisseur.png)
+![Smoother architecture](Architecture de lisseur.png)
 
 ## Pipeline
 

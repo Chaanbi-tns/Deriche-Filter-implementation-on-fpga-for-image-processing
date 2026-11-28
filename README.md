@@ -3,7 +3,7 @@
 VHDL video processing pipeline built around a hardware-optimized Deriche recursive smoothing filter.
 Electrical Engineering studies, ENIT (National Engineering School of Tunis).
 
-![Processing chain](docs/Chaine_de_traitement.png)
+![Processing chain](Chaine_de_traitement.png)
 
 ## Core equation
 
@@ -13,7 +13,7 @@ Electrical Engineering studies, ENIT (National Engineering School of Tunis).
 It is implemented with multiplexers, hardwired shifts and adders, without a hardware multiplier.
 No pipeline register is inserted inside the recursive loop, which preserves the filter equation.
 
-![Smoother architecture](docs/Architecture_de_lisseur.png)
+![Smoother architecture](Architecture_de_lisseur.png)
 
 ## Pipeline
 
@@ -24,8 +24,9 @@ No pipeline register is inserted inside the recursive loop, which preserves the 
 | Bidirectional filtering | `filtre1d`, `LIFO` |
 | Window, zoom and display | `window`, `zoom`, `y2rgb`, `rgb2vga` |
 
-![Block design](docs/Block_Design.png)
-
+![Block design](Block_Design.png)
+![Block design](Block_Design1.png)
+![Block design](Block_Design2.png)
 ## Repository layout
 
 | Folder | Content |
@@ -45,7 +46,7 @@ No pipeline register is inserted inside the recursive loop, which preserves the 
 3. In `design_1`, run *Generate Output Products*, then *Create HDL Wrapper* if needed.
 4. Run synthesis, implementation and bitstream generation.
 
-![FPGA board](docs/Carte_FPGA.png)
+![FPGA board](Carte_FPGA.png)
 
 ## Credits
 

@@ -104,7 +104,7 @@ The equation maps to a subtractor, a multiplication by γ, an adder and a regist
 4. Run synthesis, implementation and bitstream generation.
 
 <p align="center"><img src="Carte_FPGA.png" alt="FPGA board" width="70%"></p>
-
+<p align="center"><img src="Figure1.png" alt="FPGA board" width="70%"></p>
 ---
 
 ## 🤝 Credits and Author

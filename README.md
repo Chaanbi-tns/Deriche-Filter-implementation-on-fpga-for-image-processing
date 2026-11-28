@@ -103,8 +103,12 @@ The equation maps to a subtractor, a multiplication by γ, an adder and a regist
 3. In `design_1`, run *Generate Output Products*, then *Create HDL Wrapper* if needed.
 4. Run synthesis, implementation and bitstream generation.
 
-<p align="center"><img src="Carte_FPGA.png" alt="FPGA board" width="70%"></p>
-<p align="center"><img src="Figure1.png" alt="FPGA board" width="70%"></p>
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="Carte_FPGA.png"><img src="Carte_FPGA.png" alt="FPGA board" width="100%"></a></td>
+    <td width="50%" align="center"><a href="Figure1.png"><img src="Figure1.png" alt="Figure 1" width="100%"></a></td>
+  </tr>
+</table>
 ---
 
 ## 🤝 Credits and Author

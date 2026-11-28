@@ -5,14 +5,14 @@
 [![Board](https://img.shields.io/badge/Board-Digilent%20Zybo-8A2BE2.svg)](#)
 [![Domain](https://img.shields.io/badge/Domain-Video%20Processing-success.svg)](#)
 
-> **Short description:** VHDL video processing pipeline built around a hardware-optimized Deriche recursive smoothing filter (Electrical Engineering studies, ENIT).
+> **Short description:** VHDL video processing pipeline built around a hardware-optimized Deriche recursive smoothing filter. Starting from its transfer function, the equation is transformed into an architecture based on multiplexers, shifts and adders (Electrical Engineering studies, ENIT).
 
 ---
 
 ## 📌 Table of Contents
 
 - [Overview](#-overview)
-- [Core Equation](#-core-equation)
+- [From Equation to Architecture](#-from-equation-to-architecture)
 - [Pipeline](#-pipeline)
 - [Block Design](#-block-design)
 - [Repository Layout](#-repository-layout)
@@ -27,15 +27,35 @@
 
 ---
 
-## 🧮 Core Equation
+## 🧮 From Equation to Architecture
 
-$$y[n] = {\color{dodgerblue}x[n]} + {\color{red}\gamma}\,\big({\color{green}y[n-1]} - {\color{dodgerblue}x[n]}\big)$$
+### 🔵 Step 1: Transfer function to recurrence equation
+
+Starting from the first-order transfer function H(z), with γ = e<sup>-α</sup>, we obtain:
+
+$$y_n = {\color{red}\gamma} \cdot ({\color{green}y_{n-1}} - {\color{dodgerblue}x_n}) + {\color{dodgerblue}x_n}$$
+
+<p align="center"><img src="Equation1.png" alt="Derivation of the recurrence equation" width="70%"></p>
+
+### 🟢 Step 2: Direct architecture
+
+The equation maps to a subtractor, a multiplication by γ, an adder and a register (R) that stores the previous output.
+
+<p align="center"><img src="Equation%20vers%20archietectures.png" alt="Direct architecture of the recursive cell" width="70%"></p>
+
+### 🟠 Step 3: Multiplier-free architecture
+
+γ is coded on 3 bits. The equation is rewritten so that each bit drives a multiplexer:
+
+<p align="center"><img src="Equation2.png" alt="Architecture with multiplexers, shifts and adders" width="70%"></p>
 
 > [!TIP]
-> γ is coded on 3 bits, so the product is a sum of negative powers of 2. It is implemented with **multiplexers, hardwired shifts and adders**, without a hardware multiplier.
+> Each bit of γ selects x<sub>n</sub> (0) or y<sub>n-1</sub> (1). The selected values are weighted by 2<sup>-1</sup>, 2<sup>-2</sup> and 2<sup>-3</sup> using **hardwired shifts**, then added: no hardware multiplier.
 
 > [!IMPORTANT]
 > No pipeline register is inserted inside the recursive loop, which preserves the filter equation.
+
+### 🟣 Smoother architecture
 
 ![Smoother architecture](Architecture%20de%20lisseur.png)
 
@@ -88,6 +108,8 @@ $$y[n] = {\color{dodgerblue}x[n]} + {\color{red}\gamma}\,\big({\color{green}y[n-
 ---
 
 ## 🤝 Credits and Author
+
+Equation and architecture figures come from the ENIT course material *Projet FPGA : Détection de contours* (v2.2).
 
 The `dvi2rgb` and `rgb2vga` IP cores are third-party work; their own license terms apply.
 

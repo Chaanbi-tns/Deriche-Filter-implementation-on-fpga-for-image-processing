@@ -55,7 +55,7 @@ No pipeline register is inserted inside the recursive loop, which preserves the 
 4. Run synthesis, implementation and bitstream generation.
 
 ![FPGA board](Carte_FPGA.png)
-
+![Results](Figure1.png)
 ## Credits
 
 The `dvi2rgb` and `rgb2vga` IP cores are third-party work; their own license terms apply.

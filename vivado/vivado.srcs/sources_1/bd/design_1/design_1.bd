@@ -1,0 +1,915 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x710CE9330AE2D067",
+      "device": "xc7z010clg400-1",
+      "gen_directory": "../../../../vivado.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "dvi2rgb_0": "",
+      "clk_wiz": "",
+      "rgb2y_0": "",
+      "y2rgb_0": "",
+      "rgb2vga_0": "",
+      "GND": "",
+      "VDD": "",
+      "window_0": "",
+      "video_operators_0": "",
+      "zoom_0": ""
+    },
+    "interface_ports": {
+      "ddc": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:iic:1.0",
+        "vlnv": "xilinx.com:interface:iic_rtl:1.0",
+        "port_maps": {
+          "SCL_I": {
+            "physical_name": "ddc_scl_i",
+            "direction": "I"
+          },
+          "SCL_O": {
+            "physical_name": "ddc_scl_o",
+            "direction": "O"
+          },
+          "SCL_T": {
+            "physical_name": "ddc_scl_t",
+            "direction": "O"
+          },
+          "SDA_I": {
+            "physical_name": "ddc_sda_i",
+            "direction": "I"
+          },
+          "SDA_O": {
+            "physical_name": "ddc_sda_o",
+            "direction": "O"
+          },
+          "SDA_T": {
+            "physical_name": "ddc_sda_t",
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "ports": {
+      "clk": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_sys_clock",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "125000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0"
+          }
+        }
+      },
+      "vga_r": {
+        "direction": "O",
+        "left": "4",
+        "right": "0"
+      },
+      "vga_g": {
+        "direction": "O",
+        "left": "5",
+        "right": "0"
+      },
+      "vga_b": {
+        "direction": "O",
+        "left": "4",
+        "right": "0"
+      },
+      "vga_hs": {
+        "direction": "O"
+      },
+      "vga_vs": {
+        "direction": "O"
+      },
+      "hdmi_hpd": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "hdmi_out_en": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "hdmi_clk_p": {
+        "direction": "I"
+      },
+      "hdmi_clk_n": {
+        "direction": "I"
+      },
+      "hdmi_d_p": {
+        "direction": "I",
+        "left": "2",
+        "right": "0"
+      },
+      "hdmi_d_n": {
+        "direction": "I",
+        "left": "2",
+        "right": "0"
+      },
+      "SW0": {
+        "direction": "I"
+      },
+      "SW1": {
+        "direction": "I"
+      },
+      "SW2": {
+        "direction": "I"
+      },
+      "BTN0": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      }
+    },
+    "components": {
+      "dvi2rgb_0": {
+        "vlnv": "digilentinc.com:ip:dvi2rgb:1.7",
+        "ip_revision": "1",
+        "xci_name": "design_1_dvi2rgb_0_0",
+        "xci_path": "ip\\design_1_dvi2rgb_0_0\\design_1_dvi2rgb_0_0.xci",
+        "inst_hier_path": "dvi2rgb_0",
+        "parameters": {
+          "kClkRange": {
+            "value": "1"
+          },
+          "kEdidFileName": {
+            "value": "720p_edid.data"
+          }
+        }
+      },
+      "clk_wiz": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "ip_revision": "17",
+        "xci_name": "design_1_clk_wiz_0",
+        "xci_path": "ip\\design_1_clk_wiz_0\\design_1_clk_wiz_0.xci",
+        "inst_hier_path": "clk_wiz",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CLKIN1_JITTER_PS": {
+            "value": "80.0"
+          },
+          "CLKOUT1_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT1_JITTER": {
+            "value": "109.241"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "96.948"
+          },
+          "CLKOUT1_REQUESTED_OUT_FREQ": {
+            "value": "200.000"
+          },
+          "CLKOUT2_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT3_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT4_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT5_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT6_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLKOUT7_DRIVES": {
+            "value": "BUFG"
+          },
+          "CLK_IN1_BOARD_INTERFACE": {
+            "value": "Custom"
+          },
+          "MMCM_BANDWIDTH": {
+            "value": "OPTIMIZED"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "8"
+          },
+          "MMCM_CLKIN1_PERIOD": {
+            "value": "8.000"
+          },
+          "MMCM_CLKIN2_PERIOD": {
+            "value": "10.0"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "5"
+          },
+          "MMCM_COMPENSATION": {
+            "value": "ZHOLD"
+          },
+          "PRIMITIVE": {
+            "value": "PLL"
+          },
+          "USE_BOARD_FLOW": {
+            "value": "true"
+          },
+          "USE_LOCKED": {
+            "value": "false"
+          },
+          "USE_RESET": {
+            "value": "false"
+          }
+        }
+      },
+      "rgb2y_0": {
+        "vlnv": "xilinx.com:module_ref:rgb2y:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_rgb2y_0_0",
+        "xci_path": "ip\\design_1_rgb2y_0_0\\design_1_rgb2y_0_0.xci",
+        "inst_hier_path": "rgb2y_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "rgb2y",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "design_1_dvi2rgb_0_0_PixelClk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "RGB": {
+            "direction": "I",
+            "left": "23",
+            "right": "0"
+          },
+          "HSync_in": {
+            "direction": "I"
+          },
+          "VSync_in": {
+            "direction": "I"
+          },
+          "blank_in": {
+            "direction": "I"
+          },
+          "Y": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_out": {
+            "direction": "O"
+          },
+          "VSync_out": {
+            "direction": "O"
+          },
+          "blank_out": {
+            "direction": "O"
+          }
+        }
+      },
+      "y2rgb_0": {
+        "vlnv": "xilinx.com:module_ref:y2rgb:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_y2rgb_0_0",
+        "xci_path": "ip\\design_1_y2rgb_0_0\\design_1_y2rgb_0_0.xci",
+        "inst_hier_path": "y2rgb_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "y2rgb",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "y": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_in": {
+            "direction": "I"
+          },
+          "VSync_in": {
+            "direction": "I"
+          },
+          "blank_in": {
+            "direction": "I"
+          },
+          "rgb": {
+            "direction": "O",
+            "left": "23",
+            "right": "0"
+          },
+          "HSync_out": {
+            "direction": "O"
+          },
+          "VSync_out": {
+            "direction": "O"
+          },
+          "blank_out": {
+            "direction": "O"
+          }
+        }
+      },
+      "rgb2vga_0": {
+        "vlnv": "digilentinc.com:ip:rgb2vga:1.0",
+        "ip_revision": "3",
+        "xci_name": "design_1_rgb2vga_0_0",
+        "xci_path": "ip\\design_1_rgb2vga_0_0\\design_1_rgb2vga_0_0.xci",
+        "inst_hier_path": "rgb2vga_0"
+      },
+      "GND": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "design_1_xlconstant_0_0",
+        "xci_path": "ip\\design_1_xlconstant_0_0\\design_1_xlconstant_0_0.xci",
+        "inst_hier_path": "GND",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          }
+        }
+      },
+      "VDD": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "design_1_xlconstant_0_1",
+        "xci_path": "ip\\design_1_xlconstant_0_1\\design_1_xlconstant_0_1.xci",
+        "inst_hier_path": "VDD",
+        "has_run_ip_tcl": "true"
+      },
+      "window_0": {
+        "vlnv": "xilinx.com:module_ref:window:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_window_0_0",
+        "xci_path": "ip\\design_1_window_0_0\\design_1_window_0_0.xci",
+        "inst_hier_path": "window_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "window",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "design_1_dvi2rgb_0_0_PixelClk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "Y_in": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_in": {
+            "direction": "I"
+          },
+          "VSync_in": {
+            "direction": "I"
+          },
+          "blank_in": {
+            "direction": "I"
+          },
+          "Y_out": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_out": {
+            "direction": "O"
+          },
+          "VSync_out": {
+            "direction": "O"
+          },
+          "blank_out": {
+            "direction": "O"
+          },
+          "enable_out": {
+            "direction": "O"
+          },
+          "col_out": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          },
+          "lin_out": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          }
+        }
+      },
+      "video_operators_0": {
+        "vlnv": "xilinx.com:module_ref:video_operators:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_video_operators_0_0",
+        "xci_path": "ip\\design_1_video_operators_0_0\\design_1_video_operators_0_0.xci",
+        "inst_hier_path": "video_operators_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "video_operators",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_dvi2rgb_0_0_PixelClk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "Y_in": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_in": {
+            "direction": "I"
+          },
+          "VSync_in": {
+            "direction": "I"
+          },
+          "blank_in": {
+            "direction": "I"
+          },
+          "enable_in": {
+            "direction": "I"
+          },
+          "col_in": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "lin_in": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "g2": {
+            "direction": "I"
+          },
+          "g1": {
+            "direction": "I"
+          },
+          "g0": {
+            "direction": "I"
+          },
+          "Y_out": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_out": {
+            "direction": "O"
+          },
+          "VSync_out": {
+            "direction": "O"
+          },
+          "blank_out": {
+            "direction": "O"
+          },
+          "enable_out": {
+            "direction": "O"
+          },
+          "col_out": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          },
+          "lin_out": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          }
+        }
+      },
+      "zoom_0": {
+        "vlnv": "xilinx.com:module_ref:zoom:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_zoom_0_0",
+        "xci_path": "ip\\design_1_zoom_0_0\\design_1_zoom_0_0.xci",
+        "inst_hier_path": "zoom_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "zoom",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "CLK_DOMAIN": {
+                "value": "design_1_dvi2rgb_0_0_PixelClk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "Y_in": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_in": {
+            "direction": "I"
+          },
+          "VSync_in": {
+            "direction": "I"
+          },
+          "blank_in": {
+            "direction": "I"
+          },
+          "enable_in": {
+            "direction": "I"
+          },
+          "col_in": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "lin_in": {
+            "direction": "I",
+            "left": "10",
+            "right": "0"
+          },
+          "Y_out": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "HSync_out": {
+            "direction": "O"
+          },
+          "VSync_out": {
+            "direction": "O"
+          },
+          "blank_out": {
+            "direction": "O"
+          },
+          "enable_out": {
+            "direction": "O"
+          },
+          "col_out": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          },
+          "lin_out": {
+            "direction": "O",
+            "left": "10",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "dvi2rgb_0_DDC": {
+        "interface_ports": [
+          "ddc",
+          "dvi2rgb_0/DDC"
+        ]
+      }
+    },
+    "nets": {
+      "BTN0_1": {
+        "ports": [
+          "BTN0",
+          "video_operators_0/reset"
+        ]
+      },
+      "GND_dout": {
+        "ports": [
+          "GND/dout",
+          "hdmi_out_en"
+        ]
+      },
+      "SW0_1": {
+        "ports": [
+          "SW0",
+          "video_operators_0/g0"
+        ]
+      },
+      "SW1_1": {
+        "ports": [
+          "SW1",
+          "video_operators_0/g1"
+        ]
+      },
+      "SW2_1": {
+        "ports": [
+          "SW2",
+          "video_operators_0/g2"
+        ]
+      },
+      "VDD_dout": {
+        "ports": [
+          "VDD/dout",
+          "hdmi_hpd"
+        ]
+      },
+      "clk_wiz_clk_out1": {
+        "ports": [
+          "clk_wiz/clk_out1",
+          "dvi2rgb_0/RefClk"
+        ]
+      },
+      "dvi2rgb_0_PixelClk": {
+        "ports": [
+          "dvi2rgb_0/PixelClk",
+          "rgb2y_0/clk",
+          "window_0/clk",
+          "rgb2vga_0/PixelClk",
+          "video_operators_0/clk",
+          "zoom_0/clk"
+        ]
+      },
+      "dvi2rgb_0_vid_pData": {
+        "ports": [
+          "dvi2rgb_0/vid_pData",
+          "rgb2y_0/RGB"
+        ]
+      },
+      "dvi2rgb_0_vid_pHSync": {
+        "ports": [
+          "dvi2rgb_0/vid_pHSync",
+          "rgb2y_0/HSync_in"
+        ]
+      },
+      "dvi2rgb_0_vid_pVDE": {
+        "ports": [
+          "dvi2rgb_0/vid_pVDE",
+          "rgb2y_0/blank_in"
+        ]
+      },
+      "dvi2rgb_0_vid_pVSync": {
+        "ports": [
+          "dvi2rgb_0/vid_pVSync",
+          "rgb2y_0/VSync_in"
+        ]
+      },
+      "hdmi_ck_n_1": {
+        "ports": [
+          "hdmi_clk_n",
+          "dvi2rgb_0/TMDS_Clk_n"
+        ]
+      },
+      "hdmi_clk_p_1": {
+        "ports": [
+          "hdmi_clk_p",
+          "dvi2rgb_0/TMDS_Clk_p"
+        ]
+      },
+      "hdmi_d_n_1": {
+        "ports": [
+          "hdmi_d_n",
+          "dvi2rgb_0/TMDS_Data_n"
+        ]
+      },
+      "hdmi_d_p_1": {
+        "ports": [
+          "hdmi_d_p",
+          "dvi2rgb_0/TMDS_Data_p"
+        ]
+      },
+      "rgb2vga_0_vga_pBlue": {
+        "ports": [
+          "rgb2vga_0/vga_pBlue",
+          "vga_b"
+        ]
+      },
+      "rgb2vga_0_vga_pGreen": {
+        "ports": [
+          "rgb2vga_0/vga_pGreen",
+          "vga_g"
+        ]
+      },
+      "rgb2vga_0_vga_pHSync": {
+        "ports": [
+          "rgb2vga_0/vga_pHSync",
+          "vga_hs"
+        ]
+      },
+      "rgb2vga_0_vga_pRed": {
+        "ports": [
+          "rgb2vga_0/vga_pRed",
+          "vga_r"
+        ]
+      },
+      "rgb2vga_0_vga_pVSync": {
+        "ports": [
+          "rgb2vga_0/vga_pVSync",
+          "vga_vs"
+        ]
+      },
+      "rgb2y_0_HSync_out": {
+        "ports": [
+          "rgb2y_0/HSync_out",
+          "window_0/HSync_in"
+        ]
+      },
+      "rgb2y_0_VSync_out": {
+        "ports": [
+          "rgb2y_0/VSync_out",
+          "window_0/VSync_in"
+        ]
+      },
+      "rgb2y_0_Y": {
+        "ports": [
+          "rgb2y_0/Y",
+          "window_0/Y_in"
+        ]
+      },
+      "rgb2y_0_blank_out": {
+        "ports": [
+          "rgb2y_0/blank_out",
+          "window_0/blank_in"
+        ]
+      },
+      "sys_clock_1": {
+        "ports": [
+          "clk",
+          "clk_wiz/clk_in1"
+        ]
+      },
+      "video_operators_0_HSync_out": {
+        "ports": [
+          "video_operators_0/HSync_out",
+          "zoom_0/HSync_in"
+        ]
+      },
+      "video_operators_0_VSync_out": {
+        "ports": [
+          "video_operators_0/VSync_out",
+          "zoom_0/VSync_in"
+        ]
+      },
+      "video_operators_0_Y_out": {
+        "ports": [
+          "video_operators_0/Y_out",
+          "zoom_0/Y_in"
+        ]
+      },
+      "video_operators_0_blank_out": {
+        "ports": [
+          "video_operators_0/blank_out",
+          "zoom_0/blank_in"
+        ]
+      },
+      "video_operators_0_col_out": {
+        "ports": [
+          "video_operators_0/col_out",
+          "zoom_0/col_in"
+        ]
+      },
+      "video_operators_0_enable_out": {
+        "ports": [
+          "video_operators_0/enable_out",
+          "zoom_0/enable_in"
+        ]
+      },
+      "video_operators_0_lin_out": {
+        "ports": [
+          "video_operators_0/lin_out",
+          "zoom_0/lin_in"
+        ]
+      },
+      "window_0_HSync_out": {
+        "ports": [
+          "window_0/HSync_out",
+          "video_operators_0/HSync_in"
+        ]
+      },
+      "window_0_VSync_out": {
+        "ports": [
+          "window_0/VSync_out",
+          "video_operators_0/VSync_in"
+        ]
+      },
+      "window_0_Y_out": {
+        "ports": [
+          "window_0/Y_out",
+          "video_operators_0/Y_in"
+        ]
+      },
+      "window_0_blank_out": {
+        "ports": [
+          "window_0/blank_out",
+          "video_operators_0/blank_in"
+        ]
+      },
+      "window_0_col_out": {
+        "ports": [
+          "window_0/col_out",
+          "video_operators_0/col_in"
+        ]
+      },
+      "window_0_enable_out": {
+        "ports": [
+          "window_0/enable_out",
+          "video_operators_0/enable_in"
+        ]
+      },
+      "window_0_lin_out": {
+        "ports": [
+          "window_0/lin_out",
+          "video_operators_0/lin_in"
+        ]
+      },
+      "y2rgb_0_HSync_out": {
+        "ports": [
+          "y2rgb_0/HSync_out",
+          "rgb2vga_0/rgb_pHSync"
+        ]
+      },
+      "y2rgb_0_VSync_out": {
+        "ports": [
+          "y2rgb_0/VSync_out",
+          "rgb2vga_0/rgb_pVSync"
+        ]
+      },
+      "y2rgb_0_blank_out": {
+        "ports": [
+          "y2rgb_0/blank_out",
+          "rgb2vga_0/rgb_pVDE"
+        ]
+      },
+      "y2rgb_0_rgb": {
+        "ports": [
+          "y2rgb_0/rgb",
+          "rgb2vga_0/rgb_pData"
+        ]
+      },
+      "zoom_0_HSync_out": {
+        "ports": [
+          "zoom_0/HSync_out",
+          "y2rgb_0/HSync_in"
+        ]
+      },
+      "zoom_0_VSync_out": {
+        "ports": [
+          "zoom_0/VSync_out",
+          "y2rgb_0/VSync_in"
+        ]
+      },
+      "zoom_0_Y_out": {
+        "ports": [
+          "zoom_0/Y_out",
+          "y2rgb_0/y"
+        ]
+      },
+      "zoom_0_blank_out": {
+        "ports": [
+          "zoom_0/blank_out",
+          "y2rgb_0/blank_in"
+        ]
+      }
+    }
+  }
+}

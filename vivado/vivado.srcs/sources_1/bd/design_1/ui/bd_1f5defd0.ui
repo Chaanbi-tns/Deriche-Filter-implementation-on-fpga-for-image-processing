@@ -1,0 +1,91 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.382916",
+   "Default View_TopLeft":"-588,-642",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port ddc -pg 1 -lvl 9 -x 1970 -y -70 -defaultsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x -450 -y 110 -defaultsOSRD
+preplace port port-id_vga_hs -pg 1 -lvl 9 -x 1970 -y 80 -defaultsOSRD
+preplace port port-id_vga_vs -pg 1 -lvl 9 -x 1970 -y 110 -defaultsOSRD
+preplace port port-id_hdmi_clk_p -pg 1 -lvl 0 -x -450 -y -100 -defaultsOSRD
+preplace port port-id_hdmi_clk_n -pg 1 -lvl 0 -x -450 -y -70 -defaultsOSRD
+preplace port port-id_SW0 -pg 1 -lvl 0 -x -450 -y 280 -defaultsOSRD
+preplace port port-id_SW1 -pg 1 -lvl 0 -x -450 -y 250 -defaultsOSRD
+preplace port port-id_SW2 -pg 1 -lvl 0 -x -450 -y 220 -defaultsOSRD
+preplace port port-id_BTN0 -pg 1 -lvl 0 -x -450 -y -140 -defaultsOSRD
+preplace portBus vga_r -pg 1 -lvl 9 -x 1970 -y -10 -defaultsOSRD
+preplace portBus vga_g -pg 1 -lvl 9 -x 1970 -y 20 -defaultsOSRD
+preplace portBus vga_b -pg 1 -lvl 9 -x 1970 -y 50 -defaultsOSRD
+preplace portBus hdmi_hpd -pg 1 -lvl 9 -x 1970 -y -310 -defaultsOSRD
+preplace portBus hdmi_out_en -pg 1 -lvl 9 -x 1970 -y -210 -defaultsOSRD
+preplace portBus hdmi_d_p -pg 1 -lvl 0 -x -450 -y -10 -defaultsOSRD
+preplace portBus hdmi_d_n -pg 1 -lvl 0 -x -450 -y 50 -defaultsOSRD
+preplace inst dvi2rgb_0 -pg 1 -lvl 2 -x 20 -y 100 -defaultsOSRD
+preplace inst clk_wiz -pg 1 -lvl 1 -x -300 -y 120 -defaultsOSRD
+preplace inst rgb2y_0 -pg 1 -lvl 3 -x 320 -y 100 -defaultsOSRD
+preplace inst y2rgb_0 -pg 1 -lvl 7 -x 1490 -y 80 -defaultsOSRD
+preplace inst rgb2vga_0 -pg 1 -lvl 8 -x 1780 -y 70 -defaultsOSRD
+preplace inst GND -pg 1 -lvl 8 -x 1780 -y -210 -defaultsOSRD
+preplace inst VDD -pg 1 -lvl 8 -x 1780 -y -310 -defaultsOSRD
+preplace inst window_0 -pg 1 -lvl 4 -x 590 -y 90 -defaultsOSRD
+preplace inst video_operators_0 -pg 1 -lvl 5 -x 930 -y 120 -defaultsOSRD
+preplace inst zoom_0 -pg 1 -lvl 6 -x 1230 -y 110 -defaultsOSRD
+preplace netloc BTN0_1 1 0 5 -420J -60 NJ -60 NJ -60 NJ -60 780
+preplace netloc GND_dout 1 8 1 N -210
+preplace netloc SW0_1 1 0 5 -410J 230 NJ 230 NJ 230 NJ 230 N
+preplace netloc SW1_1 1 0 5 -430J 240 NJ 240 NJ 240 NJ 240 790
+preplace netloc SW2_1 1 0 5 -420J 250 NJ 250 NJ 250 NJ 250 720
+preplace netloc VDD_dout 1 8 1 N -310
+preplace netloc clk_wiz_clk_out1 1 1 1 -180 120n
+preplace netloc dvi2rgb_0_PixelClk 1 2 6 190 0 460 -30 800 -50 1100 -20 N -20 1620
+preplace netloc dvi2rgb_0_vid_pData 1 2 1 200 70n
+preplace netloc dvi2rgb_0_vid_pHSync 1 2 1 180 90n
+preplace netloc dvi2rgb_0_vid_pVDE 1 2 1 180 130n
+preplace netloc dvi2rgb_0_vid_pVSync 1 2 1 180 110n
+preplace netloc hdmi_ck_n_1 1 0 2 NJ -70 -190
+preplace netloc hdmi_clk_p_1 1 0 2 NJ -100 -180
+preplace netloc hdmi_d_n_1 1 0 2 NJ 50 -210
+preplace netloc hdmi_d_p_1 1 0 2 NJ -10 -200
+preplace netloc rgb2vga_0_vga_pBlue 1 8 1 1950 50n
+preplace netloc rgb2vga_0_vga_pGreen 1 8 1 1940 20n
+preplace netloc rgb2vga_0_vga_pHSync 1 8 1 1930 80n
+preplace netloc rgb2vga_0_vga_pRed 1 8 1 1930 -10n
+preplace netloc rgb2vga_0_vga_pVSync 1 8 1 N 110
+preplace netloc rgb2y_0_HSync_out 1 3 1 N 90
+preplace netloc rgb2y_0_VSync_out 1 3 1 N 110
+preplace netloc rgb2y_0_Y 1 3 1 N 70
+preplace netloc rgb2y_0_blank_out 1 3 1 N 130
+preplace netloc sys_clock_1 1 0 1 -420 110n
+preplace netloc video_operators_0_HSync_out 1 5 1 N 80
+preplace netloc video_operators_0_VSync_out 1 5 1 N 100
+preplace netloc video_operators_0_Y_out 1 5 1 N 60
+preplace netloc video_operators_0_blank_out 1 5 1 N 120
+preplace netloc video_operators_0_col_out 1 5 1 N 160
+preplace netloc video_operators_0_enable_out 1 5 1 N 140
+preplace netloc video_operators_0_lin_out 1 5 1 N 180
+preplace netloc window_0_HSync_out 1 4 1 770 50n
+preplace netloc window_0_VSync_out 1 4 1 760 70n
+preplace netloc window_0_Y_out 1 4 1 780 30n
+preplace netloc window_0_blank_out 1 4 1 750 90n
+preplace netloc window_0_col_out 1 4 1 730 130n
+preplace netloc window_0_enable_out 1 4 1 740 110n
+preplace netloc window_0_lin_out 1 4 1 720 150n
+preplace netloc y2rgb_0_HSync_out 1 7 1 1610 60n
+preplace netloc y2rgb_0_VSync_out 1 7 1 1630 80n
+preplace netloc y2rgb_0_blank_out 1 7 1 1630 100n
+preplace netloc y2rgb_0_rgb 1 7 1 1610 40n
+preplace netloc zoom_0_HSync_out 1 6 1 N 70
+preplace netloc zoom_0_VSync_out 1 6 1 N 90
+preplace netloc zoom_0_Y_out 1 6 1 N 50
+preplace netloc zoom_0_blank_out 1 6 1 N 110
+preplace netloc dvi2rgb_0_DDC 1 2 7 180 -70 N -70 N -70 N -70 N -70 N -70 N
+levelinfo -pg 1 -450 -300 20 320 590 930 1230 1490 1780 1970
+pagesize -pg 1 -db -bbox -sgen -600 -500 2140 720
+"
+}
+{
+   "da_board_cnt":"2",
+   "da_clkrst_cnt":"1"
+}
